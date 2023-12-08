@@ -6,8 +6,8 @@
 
 # Table of Content
 * Project Overview
+* Schematic and Software flow diagram
 * Connection and Parts 
-* Schematic 
 * Source Code 
 * Futurn Direction
 
@@ -24,6 +24,13 @@ Our project is a live Morse Code translator that translates each character to Mo
 
 
 ![Screen Shot 2023-12-08 at 7 12 06 AM](https://github.com/allen1wu/morse-code-translator/assets/153250145/1212d1bb-3d9a-4a78-b942-5c8161d817ed)
+
+# Schematic and Software flow diagram
+
+<img width="941" alt="Screen Shot 2023-12-08 at 12 02 52 PM" src="https://github.com/allen1wu/morse-code-translator/assets/153250145/7be97d80-3306-4c95-9fa7-210719a92ea5">
+
+<img width="913" alt="Screen Shot 2023-12-08 at 1 53 38 PM" src="https://github.com/allen1wu/morse-code-translator/assets/153250145/28c1e0ce-646c-460f-b482-2988ddd8311e">
+
 
 # Connection and Parts
 
@@ -63,9 +70,6 @@ p15|B encoder output bit |
 gnd|C encoder common | 
 Vout|+ LED+ for RGB LED | 
 p16|SW pushbutton | 
-# Schematic 
-
-<img width="941" alt="Screen Shot 2023-12-08 at 12 02 52 PM" src="https://github.com/allen1wu/morse-code-translator/assets/153250145/7be97d80-3306-4c95-9fa7-210719a92ea5">
 
 
 
