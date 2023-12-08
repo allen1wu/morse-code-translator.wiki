@@ -21,6 +21,9 @@ Our project is a live Morse Code translator that translates each character to Mo
 
 <img width="351" alt="Screen Shot 2023-12-08 at 6 29 15 AM" src="https://github.com/allen1wu/morse-code-translator/assets/153250145/c00a0146-aa79-4efc-9ad6-2cba216784f4">
 
+
+![Screen Shot 2023-12-08 at 7 12 06 AM](https://github.com/allen1wu/morse-code-translator/assets/153250145/1212d1bb-3d9a-4a78-b942-5c8161d817ed)
+
 # Connection and Parts
 
 |mbed | BLE Bluetooth Module |MicroUSB Connector| uLCD|
@@ -439,12 +442,11 @@ int main()
                 a = "";
                 play(textToMorse(c));
                 dev.puts(&c);
-
-
             }
         }
-        
-
     }
 }
+```
 
+# Future direction
+In the future, our Morse Code Translator project using Mbed aims to evolve into a versatile communication tool by integrating a sophisticated file system for storing and retrieving encoded messages. We plan to enhance user accessibility with the introduction of a virtual keyboard interface, eliminating the need for external hardware. Recognizing its educational potential, the project will feature interactive tutorials and challenges to facilitate Morse Code learning. Additionally, we aspire to make the translator compatible with various platforms and foster community collaboration for continuous improvement and innovation.
