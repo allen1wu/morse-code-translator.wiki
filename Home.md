@@ -5,8 +5,8 @@
 
 # Table of Content
 * Project Overview
-* Parts List
-* Schematic and Connection
+* Connection and Parts 
+* Schematic 
 * Source Code 
 * Futurn Direction
 
@@ -21,7 +21,7 @@ Our project is a live Morse Code translator that translates each character to Mo
 
 <img width="351" alt="Screen Shot 2023-12-08 at 6 29 15 AM" src="https://github.com/allen1wu/morse-code-translator/assets/153250145/c00a0146-aa79-4efc-9ad6-2cba216784f4">
 
-# Schematic and Connection
+# Connection and Parts
 
 |mbed | BLE Bluetooth Module |MicroUSB Connector| uLCD|
 |--|-- | --| --|
@@ -61,6 +61,8 @@ Vout|+ LED+ for RGB LED |
 p16|SW pushbutton | 
 
 # Source Code 
+
+```C++
 #include "mbed.h"
 #include "USBKeyboard.h"
 #include "uLCD_4DGL.h"
@@ -83,9 +85,6 @@ PinDetect pbSend(p22);
 string fullMsg = "";
 InterruptIn RPG_A(p14);
 InterruptIn RPG_B(p15);
-
-AnalogIn sig(p16);             // Gives the rectified and integrated EMG signal
-
 
 char buffer[128];
 volatile int mode = 0;   // 0 = text to morse, 1 = morse to text
@@ -116,9 +115,6 @@ void adjSpeed() {
     uLCD.color(RED);
     uLCD.printf("Speed: %d", enc_count);
     uLCD.color(GREEN);
-
-   
-
 }
 
 void changeMode() {
@@ -127,18 +123,12 @@ void changeMode() {
     stage++;
     mode = !mode;
     led2 = !led2;
-
     uLCD.cls();
     uLCD.locate(0,15);
     uLCD.color(WHITE);
     if(mode == 0) {uLCD.printf("Mode0: Txt to Mrs");}
     if(mode == 1) {uLCD.printf("Mode1: Mrs to Txt");}
-    //if(mode == 2) {uLCD.printf("Mode2: EMG to Txt");}
-
     uLCD.color(GREEN);
-    
-    //uLCD.locate(0,0);
-
     fullMsg = "";
 }
 
@@ -458,9 +448,3 @@ int main()
     }
 }
 
-
-
-
-
-
- 
