@@ -1,7 +1,8 @@
 # Welcome to the Morse code translator !
 **Team member: William Trimble (Section B), Wendi Wu (Section A)**
 
-<img width="524" alt="Screen Shot 2023-12-08 at 6 23 51 AM" src="https://github.com/allen1wu/morse-code-translator/assets/153250145/f666fc6c-db09-45a5-aaba-38c9b2d2ea15">
+<img width="797" alt="Screen Shot 2023-12-08 at 12 05 24 PM" src="https://github.com/allen1wu/morse-code-translator/assets/153250145/57a0b8de-11a4-4a1d-8a84-29e16643c7c7">
+
 
 # Table of Content
 * Project Overview
