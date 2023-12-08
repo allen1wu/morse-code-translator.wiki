@@ -62,6 +62,11 @@ p15|B encoder output bit |
 gnd|C encoder common | 
 Vout|+ LED+ for RGB LED | 
 p16|SW pushbutton | 
+# Schematic 
+
+<img width="941" alt="Screen Shot 2023-12-08 at 12 02 52 PM" src="https://github.com/allen1wu/morse-code-translator/assets/153250145/7be97d80-3306-4c95-9fa7-210719a92ea5">
+
+
 
 # Source Code 
 
